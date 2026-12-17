@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-label="DualStack Radar: Captação automática de leads: varre plataformas de freelance atrás de projetos de TI e gera propostas comerciais personalizadas com IA.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+    <radialGradient id="r"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="600" height="260" rx="18"/></clipPath>
+    <style>
+      .t{font:800 28px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#F8FAFC}
+      .k{font:700 13px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#A78BFA;letter-spacing:2px}
+      .d{font:400 17px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#CBD5E1}
+      .tag{font:600 13px 'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace;fill:#E2E8F0}
+      .cta{font:700 14px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:url(#g)}
+      .glow{animation:m 9s ease-in-out infinite}
+      @keyframes m{0%,100%{transform:translate(0,0)}50%{transform:translate(-260px,60px)}}
+      .edge{stroke-dasharray:240 1440;animation:run 6s linear infinite}
+      @keyframes run{to{stroke-dashoffset:-1680}}
+      .ico{transform-origin:528px 56px;animation:bob 3s ease-in-out infinite}
+      @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-6deg)}}
+      .in{opacity:0;animation:in .8s .15s ease-out forwards}
+      @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="260" fill="#0B1020"/>
+    <circle class="glow" cx="560" cy="20" r="220" fill="url(#r)"/>
+    <rect width="600" height="4" fill="url(#g)"/>
+  </g>
+  <rect x="1" y="1" width="598" height="258" rx="17" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+  <rect class="edge" x="1" y="1" width="598" height="258" rx="17" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <g class="in">
+    <text x="32" y="50" class="k">AUTOMAÇÃO + IA</text>
+    <text x="32" y="88" class="t">DualStack Radar</text>
+    <text x="528" y="72" text-anchor="middle" class="ico" style="font-size:44px">📡</text>
+    <text x="32" y="124" class="d">Captação automática de leads: varre plataformas</text><text x="32" y="149" class="d">de freelance atrás de projetos de TI e gera</text><text x="32" y="174" class="d">propostas comerciais personalizadas com IA.</text>
+    <rect x="32" y="196" width="78" height="30" rx="15" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="71.0" y="216" text-anchor="middle" class="tag">Python</text><rect x="120" y="196" width="112" height="30" rx="15" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="176.0" y="216" text-anchor="middle" class="tag">Playwright</text><rect x="242" y="196" width="61" height="30" rx="15" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="272.5" y="216" text-anchor="middle" class="tag">Groq</text>
+    <text x="568" y="216" text-anchor="end" class="cta">▶  ver código  →</text>
+  </g>
+</svg>

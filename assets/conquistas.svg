@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Conquistas: tetracampeão do Grand Prix SENAI de Inovação, ex-competidor WorldSkills, desenvolvedor na Adore Saúde, técnico em Desenvolvimento de Sistemas pelo SENAI e Engenharia de Software na UCSAL.">
+  <style>
+    .big{font:800 30px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .l1{font:700 17px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#F1F5F9}
+    .l2{font:400 15px 'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#94A3B8}
+    .in{opacity:0;animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .pulse{opacity:0;animation:p 2.6s ease-in-out infinite}
+    @keyframes p{0%,100%{opacity:0}50%{opacity:.85}}
+  </style>
+  <g class="in" style="animation-delay:0.15s">
+    <rect x="1" y="11" width="280" height="208" rx="18" fill="#0B1020" stroke="#FBBF24" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect class="pulse" style="animation-delay:0.0s" x="1" y="11" width="280" height="208" rx="18" fill="none" stroke="#FBBF24" stroke-width="2"/>
+    <rect x="24" y="11" width="234" height="3" rx="1.5" fill="#FBBF24"/>
+    <text x="141.0" y="78" text-anchor="middle" style="font-size:38px">🏆</text>
+    <text x="141.0" y="128" text-anchor="middle" class="big" fill="#FBBF24">4×</text>
+    <text x="141.0" y="160" text-anchor="middle" class="l1">Campeão do Grand Prix</text>
+    <text x="141.0" y="184" text-anchor="middle" class="l2">SENAI de Inovação</text>
+  </g>
+  <g class="in" style="animation-delay:0.40s">
+    <rect x="307" y="11" width="280" height="208" rx="18" fill="#0B1020" stroke="#22D3EE" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect class="pulse" style="animation-delay:0.6s" x="307" y="11" width="280" height="208" rx="18" fill="none" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="330" y="11" width="234" height="3" rx="1.5" fill="#22D3EE"/>
+    <text x="447.0" y="78" text-anchor="middle" style="font-size:38px">🌍</text>
+    <text x="447.0" y="128" text-anchor="middle" class="big" fill="#22D3EE">WorldSkills</text>
+    <text x="447.0" y="160" text-anchor="middle" class="l1">Ex-competidor</text>
+    <text x="447.0" y="184" text-anchor="middle" class="l2">na maior competição técnica</text>
+  </g>
+  <g class="in" style="animation-delay:0.65s">
+    <rect x="613" y="11" width="280" height="208" rx="18" fill="#0B1020" stroke="#A78BFA" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect class="pulse" style="animation-delay:1.2s" x="613" y="11" width="280" height="208" rx="18" fill="none" stroke="#A78BFA" stroke-width="2"/>
+    <rect x="636" y="11" width="234" height="3" rx="1.5" fill="#A78BFA"/>
+    <text x="753.0" y="78" text-anchor="middle" style="font-size:38px">💼</text>
+    <text x="753.0" y="128" text-anchor="middle" class="big" fill="#A78BFA">Adore Saúde</text>
+    <text x="753.0" y="160" text-anchor="middle" class="l1">Desenvolvedor</text>
+    <text x="753.0" y="184" text-anchor="middle" class="l2">IA, automação e integrações</text>
+  </g>
+  <g class="in" style="animation-delay:0.90s">
+    <rect x="919" y="11" width="280" height="208" rx="18" fill="#0B1020" stroke="#F472B6" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect class="pulse" style="animation-delay:1.8s" x="919" y="11" width="280" height="208" rx="18" fill="none" stroke="#F472B6" stroke-width="2"/>
+    <rect x="942" y="11" width="234" height="3" rx="1.5" fill="#F472B6"/>
+    <text x="1059.0" y="78" text-anchor="middle" style="font-size:38px">🎓</text>
+    <text x="1059.0" y="128" text-anchor="middle" class="big" fill="#F472B6">SENAI · UCSAL</text>
+    <text x="1059.0" y="160" text-anchor="middle" class="l1">Técnico em Sistemas</text>
+    <text x="1059.0" y="184" text-anchor="middle" class="l2">e Engenharia de Software</text>
+  </g>
+</svg>
