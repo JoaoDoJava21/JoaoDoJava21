@@ -97,7 +97,7 @@ Repositórios onde registro a base: Java do zero ao Spring, memória, lógica e 
 ## 📈 Atividade
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoDoJava21&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br&rank_icon=github&bg_color=0B1020&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=F472B6" alt="Estatísticas no GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoaoDoJava21&show_icons=true&hide_border=true&cache_seconds=86400&locale=pt-br&rank_icon=github&bg_color=0B1020&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=F472B6" alt="Estatísticas no GitHub"/>
   <img height="165" src="https://streak-stats.demolab.com?user=JoaoDoJava21&hide_border=true&locale=pt_BR&background=0B1020&ring=A78BFA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B&stroke=1E293B" alt="Sequência de contribuições"/>
 </p>
 
